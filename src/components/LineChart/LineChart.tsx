@@ -29,7 +29,6 @@ export const LineChart = ({ dataset }: LineChartProps) => {
   useScales(rectId);
   useDimensions(wrapperRef);
 
-  console.log(isIntersecting);
   return (
     <div>
       <p id={tooltipId} className={styles.tooltip}>
