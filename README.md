@@ -1,24 +1,24 @@
 # D3 Chart
 
-Интерактивный линейный график на React, TypeScript и D3.js. График подстраивается под ширину контейнера, поддерживает масштабирование и показывает координаты при наведении.
+An interactive line chart built with React, TypeScript, and D3.js. It adapts to its container's width, supports zooming, and shows coordinates on hover.
 
-Для запуска нужны Node.js и pnpm 8.
+Requires Node.js and pnpm 8.
 
-<img src="assets/example.gif" alt="Линейный график D3.js с масштабированием и подсказкой" height="200"/>
+<img src="assets/example.gif" alt="D3.js line chart with zoom and a tooltip" height="200"/>
 
-## Установка зависимостей
+## Install dependencies
 
 ```
 pnpm i
 ```
 
-## Запуск локально
+## Run locally
 
 ```
 pnpm run dev
 ```
 
-## Сборка
+## Build
 
 ```
 pnpm build
